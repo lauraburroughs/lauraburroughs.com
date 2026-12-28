@@ -1,0 +1,49 @@
+{% macro projectNavigation(previous=null, next=null) %}
+
+<nav class="project-navigation" aria-label="Project navigation">
+
+    <div class="project-navigation-grid">
+
+        <div class="project-navigation-previous">
+
+            {% if previous %}
+
+            <a href="{{ previous.url | escape }}">
+                <span class="project-navigation-label">
+                    Previous project
+                </span>
+                <span>
+                    &larr; {{ previous.title | escape }}
+                </span>
+            </a>
+
+            {% endif %}
+
+        </div>
+
+        <div class="project-navigation-next">
+
+            {% if next %}
+
+            <a href="{{ next.url | escape }}">
+                <span class="project-navigation-label">
+                    Next project
+                </span>
+                <span>
+                    {{ next.title | escape }} &rarr;
+                </span>
+            </a>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+    <a class="project-navigation-all" href="/work/">
+        All projects
+    </a>
+
+</nav>
+
+{% endmacro %}

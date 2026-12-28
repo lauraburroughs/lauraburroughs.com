@@ -1,0 +1,20 @@
+{% macro projectMetadata(items=[]) %}
+
+    {% if items.length %}
+
+    <dl class="project-metadata">
+
+        {% for item in items %}
+
+        <div class="metadata-item">
+            <dt>{{ item.label | escape }}</dt>
+            <dd>{{ item.value | escape }}</dd>
+        </div>
+
+        {% endfor %}
+
+    </dl>
+
+    {% endif %}
+
+{% endmacro %}

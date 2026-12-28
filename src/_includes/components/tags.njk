@@ -1,0 +1,15 @@
+{% macro competencyTags(tags=[]) %}
+
+    {% if tags.length %}
+
+    <ul class="competency-tags" aria-label="Competencies">
+
+        {% for tag in tags %}
+        <li class="competency-tag">{{ tag | escape }}</li>
+        {% endfor %}
+
+    </ul>
+
+    {% endif %}
+
+{% endmacro %}

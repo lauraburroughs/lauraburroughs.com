@@ -1,0 +1,32 @@
+{% macro media(src="", alt="", ratio="landscape", placeholder=false, caption="") %}
+
+    {% if src or placeholder %}
+
+    <figure class="media">
+
+        <div class="media-frame media-frame--{{ ratio }}">
+
+            {% if src %}
+
+            <img src="{{ src | escape }}"
+                 alt="{{ alt | escape }}">
+
+            {% else %}
+
+            <div class="media-placeholder" aria-hidden="true">
+                Image placeholder
+            </div>
+
+            {% endif %}
+
+        </div>
+
+        {% if caption %}
+        <figcaption>{{ caption | escape }}</figcaption>
+        {% endif %}
+
+    </figure>
+
+    {% endif %}
+
+{% endmacro %}

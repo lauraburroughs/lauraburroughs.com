@@ -1,0 +1,27 @@
+{% macro articleContents(sections=[]) %}
+
+    {% if sections.length %}
+
+    <nav class="article-contents" aria-label="On this page">
+
+        <p class="article-contents-label">On this page</p>
+
+        <ul>
+
+            {% for section in sections %}
+
+            <li>
+                <a href="#{{ section.id | escape }}">
+                    {{ section.label | escape }}
+                </a>
+            </li>
+
+            {% endfor %}
+
+        </ul>
+
+    </nav>
+
+    {% endif %}
+
+{% endmacro %}

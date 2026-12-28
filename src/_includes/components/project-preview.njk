@@ -1,0 +1,50 @@
+{% from "components/media.njk" import media %}
+{% from "components/tags.njk" import competencyTags %}
+
+{% macro projectPreview(project) %}
+
+<article class="project-preview">
+
+    {{ media(
+        src=project.image or "",
+        alt=project.imageAlt or "",
+        ratio="landscape",
+        placeholder=project.placeholder or false
+    ) }}
+
+    <h3 class="project-preview-title">
+
+        <a href="{{ project.url | escape }}">
+
+            <span>{{ project.title | escape }}</span>
+
+            <svg width="24"
+                 height="24"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 aria-hidden="true"
+                 focusable="false">
+
+                <path d="M6 18L18 6M6 6H18V18"/>
+
+            </svg>
+
+        </a>
+
+    </h3>
+
+    {% if project.summary %}
+    <p class="project-preview-summary">
+        {{ project.summary | escape }}
+    </p>
+    {% endif %}
+
+    {{ competencyTags(project.tags or []) }}
+
+</article>
+
+{% endmacro %}

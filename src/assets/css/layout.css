@@ -41,3 +41,68 @@ main {
 .full-bleed {
     width: 100%;
 }
+
+
+/* Project grid */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-9) var(--space-8);
+}
+
+@media (max-width: 47.99rem) {
+
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-8);
+    }
+
+}
+
+
+/* Case study article layout */
+
+.article-layout {
+    display: grid;
+    grid-template-columns: 14rem minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-9);
+}
+
+.article-sidebar {
+    position: sticky;
+    top: 6rem;
+    max-height: calc(100vh - 7rem);
+    overflow-y: auto;
+}
+
+.article-body {
+    width: 100%;
+    max-width: var(--width-reading);
+    min-width: 0;
+}
+
+.article-body [id] {
+    scroll-margin-top: 7rem;
+}
+
+@media (max-width: 63.99rem) {
+
+    .article-layout {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    .article-sidebar {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .article-body {
+        margin-inline: auto;
+    }
+
+}
+
