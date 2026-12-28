@@ -1,3 +1,4 @@
+
 module.exports = function (eleventyConfig) {
 
     // Copy static assets without processing them.
@@ -5,6 +6,39 @@ module.exports = function (eleventyConfig) {
 
     // Preserve the custom domain configuration.
     eleventyConfig.addPassthroughCopy("CNAME");
+
+    // Retrieve case studies in their designated display order.
+    function getCaseStudies(collectionApi) {
+        return collectionApi
+            .getFilteredByTag("caseStudy")
+            .sort((a, b) => a.data.order - b.data.order);
+    }
+
+    // All case studies.
+    eleventyConfig.addCollection("caseStudies", function (collectionApi) {
+        return getCaseStudies(collectionApi);
+    });
+
+    // Programs & Systems.
+    eleventyConfig.addCollection("programsAndSystems", function (collectionApi) {
+        return getCaseStudies(collectionApi).filter(
+            project => project.data.category === "Programs & Systems"
+        );
+    });
+
+    // Leadership & Operations.
+    eleventyConfig.addCollection("leadershipAndOperations", function (collectionApi) {
+        return getCaseStudies(collectionApi).filter(
+            project => project.data.category === "Leadership & Operations"
+        );
+    });
+
+    // Technology.
+    eleventyConfig.addCollection("technology", function (collectionApi) {
+        return getCaseStudies(collectionApi).filter(
+            project => project.data.category === "Technology"
+        );
+    });
 
     return {
         dir: {
@@ -16,4 +50,5 @@ module.exports = function (eleventyConfig) {
         htmlTemplateEngine: "njk",
         markdownTemplateEngine: "njk"
     };
+
 };

@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Programs & Systems",
+        "collection": "programsAndSystems"
+    },
+    {
+        "title": "Leadership & Operations",
+        "collection": "leadershipAndOperations"
+    },
+    {
+        "title": "Technology",
+        "collection": "technology"
+    }
+]
