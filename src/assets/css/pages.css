@@ -1,0 +1,88 @@
+/* ========================================
+   Home Page
+   ======================================== */
+
+/* Hero composition */
+
+.home-hero {
+    position: relative;
+    background: var(--color-warm);
+}
+
+.home-hero .media {
+    margin: 0;
+}
+
+.home-hero .media-frame {
+    aspect-ratio: auto;
+    height: clamp(22rem, 42vw, 36rem);
+}
+
+.home-hero-content {
+    position: absolute;
+    inset-inline: 0;
+    bottom: var(--space-9);
+}
+
+.home-hero h1 {
+    max-width: 16ch;
+    margin: 0;
+    font-size: var(--text-hero);
+    font-weight: var(--weight-bold);
+    line-height: var(--leading-heading);
+    color: var(--color-text);
+}
+
+/* Editorial content */
+
+.home-content {
+    padding-block: var(--space-10) var(--space-12);
+}
+
+.home-intro {
+    max-width: var(--width-reading);
+    margin-inline: auto;
+}
+
+.home-intro p {
+    margin: 0;
+    font-size: var(--text-h3);
+    line-height: var(--leading-body);
+}
+
+/* Destination links */
+
+.home-destinations {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+    margin-top: var(--space-10);
+}
+
+/* Mobile layout */
+
+@media (max-width: 47.99rem) {
+
+    .home-hero .media-frame {
+        height: 22rem;
+    }
+
+    .home-hero-content {
+        bottom: var(--space-6);
+    }
+
+    .home-content {
+        padding-block: var(--space-8) var(--space-10);
+    }
+
+    .home-intro p {
+        font-size: var(--text-body);
+    }
+
+    .home-destinations {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+        margin-top: var(--space-8);
+    }
+
+}

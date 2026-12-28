@@ -3,7 +3,36 @@ layout: layouts/base.njk
 title: Home
 ---
 
-<div class="container">
-    <h1>Laura Burroughs</h1>
-    <p>Personal site coming soon.</p>
+{% from "components/media.njk" import media %}
+{% from "components/destination-link.njk" import destinationLink %}
+
+<section class="home-hero full-bleed">
+
+    {{ media("", "", "landscape", true) }}
+
+    <div class="home-hero-content container-wide">
+        <h1>Good systems don't happen by accident.</h1>
+    </div>
+
+</section>
+
+<div class="home-content container">
+
+    <div class="home-intro">
+        <p>
+            I'm Laura, a technology leader and project manager
+            with a particular fondness for complicated problems.
+            I like figuring out how things work, why they don't,
+            and what we can do about it.
+        </p>
+    </div>
+
+    <nav class="home-destinations" aria-label="Explore the site">
+
+        {{ destinationLink("Watch Me Work", "/work/") }}
+
+        {{ destinationLink("Woman Behind the Work", "/about/") }}
+
+    </nav>
+
 </div>
