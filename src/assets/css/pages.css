@@ -214,3 +214,58 @@
 
 }
 
+
+/* ========================================
+   Work Page
+   ======================================== */
+
+.work-page {
+    padding-block: var(--space-10) var(--space-12);
+}
+
+.work-intro {
+    margin-bottom: var(--space-9);
+}
+
+.work-intro h1 {
+    margin: 0;
+}
+
+/* Project categories */
+
+.work-category {
+    padding-top: var(--space-6);
+    border-top: var(--border-width) solid var(--color-border);
+    margin-bottom: var(--space-10);
+}
+
+.work-category h2 {
+    margin-bottom: var(--space-7);
+}
+
+.work-category:last-child {
+    margin-bottom: 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 47.99rem) {
+
+    .work-page {
+        padding-block: var(--space-8) var(--space-10);
+    }
+
+    .work-intro {
+        margin-bottom: var(--space-6);
+    }
+
+    .work-category {
+        padding-top: var(--space-5);
+        margin-bottom: var(--space-8);
+    }
+
+    .work-category h2 {
+        margin-bottom: var(--space-5);
+    }
+
+}

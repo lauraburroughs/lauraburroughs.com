@@ -1,0 +1,42 @@
+---
+layout: layouts/base.njk
+title: Work
+---
+
+{% from "components/project-preview.njk" import projectPreview %}
+
+<div class="work-page container">
+
+    <header class="work-intro">
+        <h1>Work</h1>
+    </header>
+
+    {% for category in workCategories %}
+
+        <section class="work-category">
+
+            <h2>{{ category.title | escape }}</h2>
+
+            <div class="project-grid">
+
+                {% for project in collections[category.collection] %}
+
+                    {{ projectPreview({
+                        title: project.data.title,
+                        url: project.url,
+                        summary: project.data.summary,
+                        image: project.data.image,
+                        imageAlt: project.data.imageAlt,
+                        placeholder: project.data.placeholder,
+                        tags: project.data.competencies
+                    }) }}
+
+                {% endfor %}
+
+            </div>
+
+        </section>
+
+    {% endfor %}
+
+</div>
