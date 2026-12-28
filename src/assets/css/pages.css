@@ -86,3 +86,131 @@
     }
 
 }
+
+
+/* ========================================
+   About Page
+   ======================================== */
+
+.about-page {
+    padding-block: var(--space-10) var(--space-12);
+}
+
+/* Asymmetric introduction */
+
+.about-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: center;
+    gap: var(--space-9);
+    margin-bottom: var(--space-12);
+}
+
+.about-intro-copy h1 {
+    margin-bottom: var(--space-6);
+}
+
+.about-intro-copy p {
+    margin-bottom: var(--space-4);
+}
+
+.about-portrait {
+    width: 100%;
+    max-width: 24rem;
+    justify-self: end;
+}
+
+.about-portrait .media {
+    margin: 0;
+}
+
+/* Professional narrative */
+
+.about-narrative {
+    max-width: var(--width-reading);
+}
+
+.about-section {
+    margin-bottom: var(--space-10);
+}
+
+.about-section h2 {
+    margin-bottom: var(--space-5);
+}
+
+.about-section p {
+    margin-bottom: var(--space-4);
+}
+
+.about-section p:last-child {
+    margin-bottom: 0;
+}
+
+/* Offset leadership section */
+
+.about-leadership {
+    max-width: var(--width-reading);
+    margin-inline: auto;
+    padding: var(--space-8);
+    background: var(--color-warm);
+}
+
+/* Personal closing */
+
+.about-personal {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: center;
+    gap: var(--space-9);
+    margin-bottom: 0;
+}
+
+.about-knitting .media {
+    margin: 0;
+}
+
+/* Tablet layout */
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+
+    .about-intro {
+        gap: var(--space-6);
+    }
+
+}
+
+/* Mobile layout */
+
+@media (max-width: 47.99rem) {
+
+    .about-page {
+        padding-block: var(--space-8) var(--space-10);
+    }
+
+    .about-intro {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+        margin-bottom: var(--space-9);
+    }
+
+    .about-portrait {
+        max-width: 20rem;
+        justify-self: start;
+    }
+
+    .about-section {
+        margin-bottom: var(--space-8);
+    }
+
+    .about-leadership {
+        padding: var(--space-5);
+    }
+
+	.about-personal {
+		grid-template-columns: 1fr;
+		gap: var(--space-6);
+		margin-bottom: 0;
+	}
+
+}
+
