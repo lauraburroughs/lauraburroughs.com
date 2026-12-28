@@ -1,0 +1,101 @@
+/* ========================================
+   Shared Components
+   lauraburroughs.com
+   ======================================== */
+
+/* Skip link */
+
+.skip-link {
+    position: fixed;
+    top: var(--space-2);
+    left: var(--space-2);
+    z-index: 200;
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-background);
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+/* Site header */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--color-background);
+    border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+    min-height: 4rem;
+    padding-block: var(--space-2);
+}
+
+.site-name {
+    font-family: var(--font-heading);
+    font-size: var(--text-body);
+    font-weight: var(--weight-bold);
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: var(--text-nav);
+    font-weight: var(--weight-medium);
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
+
+/* Mobile header */
+
+@media (max-width: 47.99rem) {
+
+    .site-nav ul {
+        gap: var(--space-3);
+    }
+
+}
+
+
+/* Site footer */
+
+.site-footer {
+    border-top: var(--border-width) solid var(--color-border);
+    background: var(--color-background);
+    color: var(--color-text-muted);
+}
+
+.footer-inner {
+    padding-block: var(--space-6);
+    font-size: var(--text-meta);
+    font-weight: var(--weight-medium);
+}
+

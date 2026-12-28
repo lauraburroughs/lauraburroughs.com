@@ -1,0 +1,23 @@
+<header class="site-header">
+    <div class="container-wide header-inner">
+
+        <a class="site-name" href="/">
+            {{ site.name }}
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+            <ul>
+                <li>
+                    <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+                </li>
+                <li>
+                    <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+                </li>
+                <li>
+                    <a href="/work/"{% if page.url == "/work/" %} aria-current="page"{% endif %}>Work</a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>

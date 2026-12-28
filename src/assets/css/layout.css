@@ -1,0 +1,43 @@
+/* ========================================
+   Global Layout
+   lauraburroughs.com
+   ======================================== */
+
+/* Document structure */
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Content containers */
+
+.container,
+.container-wide,
+.container-reading {
+    width: calc(100% - var(--gutter) * 2);
+    margin-inline: auto;
+}
+
+.container {
+    max-width: var(--width-standard);
+}
+
+.container-wide {
+    max-width: var(--width-wide);
+}
+
+.container-reading {
+    max-width: var(--width-reading);
+}
+
+/* Full-width sections */
+
+.full-bleed {
+    width: 100%;
+}

@@ -70,6 +70,14 @@
     --space-10: 5rem;
     --space-11: 6rem;
     --space-12: 8rem;
+    
+    /* Layout dimensions */
+
+	--width-wide: 80rem;
+	--width-standard: 70rem;
+	--width-reading: 45rem;
+
+	--gutter: var(--space-8);
 
     /* Borders and corners */
 
@@ -96,6 +104,15 @@
         --text-h2: 1.625rem;
         --text-h3: 1.3125rem;
         --text-body: 1rem;
+        --gutter: var(--space-4);
+    }
+}
+
+/* Tablet gutters */
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+    :root {
+        --gutter: var(--space-6);
     }
 }
 
