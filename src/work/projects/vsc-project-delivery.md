@@ -89,7 +89,7 @@ By the conclusion of my full-time tenure, my portfolio oversight encompassed thr
 
 Shared practices improved delivery predictability, reduced organizational silos, and enabled greater collaboration and cross-coverage. Team members reported improved work experiences through clearer expectations and greater visibility into how their contributions supported collective objectives.
 
-Product outcomes also demonstrated the value of continuous improvement. Following redevelopment, the English 10 pass rate on South Carolina's state-administered End-of-Course examination increased from approximately 40% to 92%. Student performance and evaluation data informed planning for subsequent course series.
+Product outcomes also demonstrated the value of continuous improvement. Following redevelopment, student scores on key summative assignments increased. Student performance and evaluation data informed planning for subsequent course series.
 
 The practices developed through this collaborative effort continued beyond my transition from full-time leadership. At the organization's request, I remained in a part-time strategic project management capacity.
 
