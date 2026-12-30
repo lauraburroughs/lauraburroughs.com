@@ -269,3 +269,124 @@
     }
 
 }
+
+
+/* ========================================
+   Case Study Pages
+   ======================================== */
+
+.case-study {
+    padding-block: var(--space-10) var(--space-12);
+}
+
+/* Article introduction */
+
+.case-study-header {
+    max-width: var(--width-reading);
+    margin-bottom: var(--space-8);
+}
+
+.case-study-back {
+    display: inline-block;
+    margin-bottom: var(--space-6);
+    font-size: var(--text-nav);
+    color: var(--color-accent);
+}
+
+.case-study-header h1 {
+    margin-bottom: var(--space-5);
+}
+
+.case-study-summary {
+    font-size: var(--text-h3);
+    line-height: var(--leading-body);
+    margin-bottom: var(--space-6);
+}
+
+/* Supporting media and metadata */
+
+.case-study-media {
+    margin-bottom: var(--space-8);
+}
+
+.case-study-media .media {
+    margin: 0;
+}
+
+.case-study-metadata {
+    padding-block: var(--space-6);
+    border-block: var(--border-width) solid var(--color-border);
+    margin-bottom: var(--space-9);
+}
+
+/* Article narrative */
+
+.article-body h2 {
+    margin-top: var(--space-9);
+    margin-bottom: var(--space-5);
+}
+
+.article-body h2:first-child {
+    margin-top: 0;
+}
+
+.article-body h3 {
+    margin-top: var(--space-6);
+    margin-bottom: var(--space-4);
+}
+
+.article-body p,
+.article-body ul,
+.article-body ol {
+    margin-bottom: var(--space-5);
+}
+
+.article-body img {
+    max-width: 100%;
+    height: auto;
+}
+
+.case-study-compact {
+    margin-inline: auto;
+}
+
+/* Project navigation */
+
+.case-study-navigation {
+    margin-top: var(--space-10);
+}
+
+/* Mobile layout */
+
+@media (max-width: 47.99rem) {
+
+    .case-study {
+        padding-block: var(--space-8) var(--space-10);
+    }
+
+    .case-study-header {
+        margin-bottom: var(--space-6);
+    }
+
+    .case-study-summary {
+        font-size: var(--text-body);
+    }
+
+    .case-study-media {
+        margin-bottom: var(--space-6);
+    }
+
+    .case-study-metadata {
+        margin-bottom: var(--space-6);
+    }
+
+    .article-body h2 {
+        margin-top: var(--space-8);
+    }
+
+    .case-study-navigation {
+        margin-top: var(--space-8);
+    }
+
+}
+

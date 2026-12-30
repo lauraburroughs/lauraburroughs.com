@@ -1,0 +1,92 @@
+---
+layout: layouts/base.njk
+---
+
+{% from "components/media.njk" import media %}
+{% from "components/tags.njk" import competencyTags %}
+{% from "components/metadata.njk" import projectMetadata %}
+{% from "components/article-contents.njk" import articleContents %}
+{% from "components/project-navigation.njk" import projectNavigation %}
+
+<article class="case-study container">
+
+    <header class="case-study-header">
+
+        <a class="case-study-back" href="/work/">
+            &larr; All projects
+        </a>
+
+        <h1>{{ title | escape }}</h1>
+
+        {% if summary %}
+            <p class="case-study-summary">
+                {{ summary | escape }}
+            </p>
+        {% endif %}
+
+        {{ competencyTags(competencies) }}
+
+    </header>
+
+    {% if image or placeholder %}
+
+        <div class="case-study-media">
+            {{ media(
+                src=image or "",
+                alt=imageAlt or "",
+                ratio="landscape",
+                placeholder=placeholder
+            ) }}
+        </div>
+
+    {% endif %}
+
+    {% if metadata.length %}
+
+        <div class="case-study-metadata">
+            {{ projectMetadata(metadata) }}
+        </div>
+
+    {% endif %}
+
+    {% if type == "major" and sections.length %}
+
+        <div class="article-layout">
+
+            <aside class="article-sidebar">
+                {{ articleContents(sections) }}
+            </aside>
+
+            <div class="article-body">
+                {{ content | safe }}
+            </div>
+
+        </div>
+
+    {% else %}
+
+        <div class="article-body case-study-compact">
+            {{ content | safe }}
+        </div>
+
+    {% endif %}
+
+    {% set previousProject = collections.caseStudies | getPreviousCollectionItem %}
+    {% set nextProject = collections.caseStudies | getNextCollectionItem %}
+
+    <div class="case-study-navigation">
+
+        {{ projectNavigation(
+            {
+                title: previousProject.data.title,
+                url: previousProject.url
+            } if previousProject else null,
+            {
+                title: nextProject.data.title,
+                url: nextProject.url
+            } if nextProject else null
+        ) }}
+
+    </div>
+
+</article>
