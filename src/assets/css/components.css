@@ -328,7 +328,7 @@
 /* Project navigation */
 
 .project-navigation {
-    padding-block: var(--space-6);
+    padding-block: var(--space-6) var(--space-3);
     border-top: var(--border-width) solid var(--color-border);
 }
 

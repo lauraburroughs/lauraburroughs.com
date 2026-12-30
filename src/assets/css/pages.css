@@ -103,7 +103,7 @@
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
     align-items: center;
     gap: var(--space-9);
-    margin-bottom: var(--space-12);
+    margin-bottom: var(--space-9);
 }
 
 .about-intro-copy h1 {
@@ -276,7 +276,7 @@
    ======================================== */
 
 .case-study {
-    padding-block: var(--space-10) var(--space-12);
+    padding-block: var(--space-10) var(--space-9);
 }
 
 /* Article introduction */
@@ -353,7 +353,7 @@
 /* Project navigation */
 
 .case-study-navigation {
-    margin-top: var(--space-10);
+    margin-top: var(--space-8);
 }
 
 /* Mobile layout */
@@ -361,7 +361,7 @@
 @media (max-width: 47.99rem) {
 
     .case-study {
-        padding-block: var(--space-8) var(--space-10);
+        padding-block: var(--space-8) var(--space-7);
     }
 
     .case-study-header {
@@ -385,7 +385,7 @@
     }
 
     .case-study-navigation {
-        margin-top: var(--space-8);
+        margin-top: var(--space-6);
     }
 
 }
